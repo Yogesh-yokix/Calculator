@@ -1,6 +1,6 @@
 const display = document.getElementById('display')
 
-function appendTodisplay(input){
+function appendToDisplay(input){
     display.value += input
     
 }
